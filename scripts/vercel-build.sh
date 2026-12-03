@@ -10,7 +10,10 @@ if ! command -v rustup >/dev/null 2>&1; then
   export PATH="$HOME/.cargo/bin:$PATH"
 fi
 
-rustup target add wasm32-unknown-unknown
+rustup toolchain install stable --profile minimal
+rustup default stable
+rustup target add wasm32-unknown-unknown --toolchain stable
+rustc --version
 
 if ! command -v wasm-bindgen >/dev/null 2>&1; then
   echo "Downloading statically linked wasm-bindgen 0.2.129 (musl)..."
