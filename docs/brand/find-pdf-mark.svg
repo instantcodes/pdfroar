@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 234 234" role="img" aria-label="FIND PDF">
+  <title>FIND PDF</title>
+  <rect x="0" y="0" width="234" height="234" rx="52" fill="#D93A28"/>
+  <path d="M75 48 H138 L172 82 V170 A11 11 0 0 1 161 181 H75 A11 11 0 0 1 64 170 V59 A11 11 0 0 1 75 48 Z" fill="#FFFFFF"/>
+  <path d="M138 48 L172 82 H149 A11 11 0 0 1 138 71 Z" fill="#F4B4AC"/>
+  <rect x="80" y="99" width="55" height="9" rx="4.5" fill="#D93A28"/>
+  <rect x="80" y="120" width="42" height="9" rx="4.5" fill="#D93A28"/>
+  <line x1="154" y1="168" x2="185" y2="199" stroke="#141413" stroke-width="11" stroke-linecap="round"/>
+  <circle cx="133" cy="147" r="30" fill="#FDE3DF" stroke="#141413" stroke-width="10"/>
+</svg>
